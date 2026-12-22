@@ -1,6 +1,6 @@
 # About me
 
-- GitHub username: akshitsharma98971
+- GitHub username: akshitsharma98971-commits
 - A tool I use: VS code
 - Its license: MIT License
 - Link to its license file: https://code.visualstudio.com/license
